@@ -2,7 +2,16 @@ This repository is migrated from [google code](https://code.google.com/archive/p
 
 # Introduction
 
-topeFFT is a collection of functions which can perform multi-dimensional forward/inverse FFT's on GPU using the OpenCL specification. The name tope corresponds to Torino (to) in Italy, and Peshawar (pe) in Pakistan, the two cities where this code has been partially written.
+topeFFT is a collection of functions which can perform multi-dimensional forward/inverse FFT's on GPU using the OpenCL specification. The name tope corresponds to Torino (to) in Italy, and Peshawar (pe) in Pakistan, the two cities where this code has been partially written. 
+
+## Project Team
+
+The coding activity is carried out under the project titled _Dynamic Nano-Magnetization Dynamics Control for Applications in Information and Communication Technologies (**DyNanoMag**)_, funded by Italian Ministry of Education, University, and Research (MIUR), Grant No: 2010ECA8P3.
+
+Principal Developers belonged to the research group of Prof. Carlo Stefano Ragusa, Department of Energy, Politecnico di Torino, Italy, and comprises of:
+
+* Omar Usman Khan, Current: FAST-National University, Pakistan
+* Bilal Jan, Current: FATA University, Pakistan
 
 # Features
 
